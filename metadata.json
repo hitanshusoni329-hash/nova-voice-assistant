@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Nova - AI Voice Assistant",
+  "description": "A sassy, witty, and intelligent Indian female AI voice assistant named Nova, created by Pravesh Soni.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
